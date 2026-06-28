@@ -1,0 +1,7 @@
+flask
+mediapipe
+opencv-python
+xgboost
+scikit-learn
+pandas
+numpy
